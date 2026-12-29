@@ -1,14 +1,14 @@
 cask "ssmux" do
-  version "0.7.0"
+  version "0.8.0"
 
   on_arm do
     url "https://github.com/ycchuang99/ssmux/releases/download/v#{version}/ssmux-menubar-v#{version}-aarch64-apple-darwin.zip"
-    sha256 "bf758e6fb7fe332546d55e6246d7bf15250b8a8e43284beca0540c8934cf28ba"
+    sha256 "1b8ab53b448fa1ef4b3fb360fdcdbff0b52451510a8211c7cb977753b16542e1"
   end
 
   on_intel do
     url "https://github.com/ycchuang99/ssmux/releases/download/v#{version}/ssmux-menubar-v#{version}-x86_64-apple-darwin.zip"
-    sha256 "b77a0d3e77be775f82a09c0ef2b50f7500111b977c4cc71c31f08a480915575c"
+    sha256 "37d2b7ca81b64a5cb4eced4ddb41ace9831515fc7cb51dda3296565eb34f677b"
   end
 
   name "SSMux"

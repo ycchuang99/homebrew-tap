@@ -1,23 +1,23 @@
 class Ssmux < Formula
   desc "Menu bar manager and configuration tools for AWS SSM"
   homepage "https://github.com/ycchuang99/ssmux"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ycchuang99/ssmux/releases/download/v#{version}/ssmux-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "bf3dfe9e43cfba947debbece6435b05f2e7c34528593593f56fa360b936d8a02"
+      sha256 "0b8ae4bda55f06fffdb8b1be0cc07fd0215eeec86fae96a5351bcc6de539fec8"
     else
       url "https://github.com/ycchuang99/ssmux/releases/download/v#{version}/ssmux-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "b4a686a63abdab19d767a5431b0370e952e296baf3c2ec16570d0adbfd2996c5"
+      sha256 "b182df8f1e912ce7c08a2d9491c281c8965bd491a88d3a5da2eec5a71644177d"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/ycchuang99/ssmux/releases/download/v#{version}/ssmux-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "62757d18f2db16720099e44c9e7e5a75dd2295dc5fb60a2580544b0ff1429799"
+      sha256 "0d2a58b4083242f9641773a6281908e6543aef3186c6b9a2bca405af89015c86"
     else
       odie "Linux ARM64 is not supported yet"
     end
